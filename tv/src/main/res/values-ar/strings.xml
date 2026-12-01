@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Slwo games TV</string>
+    <string name="accessibility_service_label">ترجمة Slwo games TV العائمة</string>
+    <string name="accessibility_service_description">يحافظ على عرض الترجمة العربية فوق مدخل HDMI في تلفزيونات TCL وGoogle TV.</string>
+</resources>

@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Slwo games TV</string>
+    <string name="accessibility_service_label">Slwo games TV Overlay</string>
+    <string name="accessibility_service_description">Keeps Slwo games TV active over HDMI inputs on TCL and Google TV.</string>
+</resources>
